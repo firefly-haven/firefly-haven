@@ -1,6 +1,6 @@
 # Jay Kochhar
 
-**Electrical Engineering Student @ San Francisco State University** · B.S. expected **May 2029** · San Francisco Bay Area
+**Electrical Engineering Student @ San Francisco State University** · B.S. expected **2028** · San Francisco Bay Area
 
 I build and debug systems where **electronics, embedded firmware, and software meet**: sensor interfaces, PCB prototypes, edge-AI devices, and Linux-based hardware platforms. I enjoy taking projects from architecture and schematic design through bring-up, testing, and iteration.
 
@@ -9,6 +9,15 @@ I build and debug systems where **electronics, embedded firmware, and software m
 [**Email**](mailto:jay.kochhar@gmail.com) · [**Portfolio**](https://firefly-haven.github.io/) · [**GitHub projects**](https://github.com/firefly-haven?tab=repositories)
 
 ## Featured engineering work
+
+### [Mojo V2 FPGA Logic Analyzer — 100 MS/s](https://github.com/firefly-haven/mojo-v2-logic-analyzer)
+**Spartan-6 FPGA · Verilog RTL · Xilinx ISE · SUMP · PulseView · Hardware validation**
+
+- Built an **8-channel, 100 MS/s logic analyzer** on an Embedded Micro Mojo V2 FPGA, with 65,536-sample block-RAM capture, four-stage hardware triggering, and run-length compression.
+- Implemented **SUMP protocol compatibility** for PulseView and verified UART, SPI (up to 10 MHz), and timing captures using STM32-generated test signals.
+- Developed simulation/bench checks and documented measured performance, constraints, and a **proposed, unbuilt** input-protection/PSRAM expansion shield.
+
+[Project repository & measured results](https://github.com/firefly-haven/mojo-v2-logic-analyzer) · [Portfolio case study](https://firefly-haven.github.io/projects/mojo-logic-analyzer.html)
 
 ### [60 GHz Radar Gesture Recognition — PSoC 6](https://github.com/firefly-haven/PSOC-Trigger1)
 **Embedded C · Infineon XENSIV BGT60TR13C · DEEPCRAFT · GPIO/UART**
@@ -61,7 +70,7 @@ Previously held customer-facing technical and team-leadership roles at **Best Bu
 | **Embedded hardware** | PSoC 6, STM32 (C/ARM assembly), ESP32/ESP8266, Raspberry Pi, Jetson AGX Orin; GPIO, UART, I²C, sensor and motor interfaces |
 | **Electronics & validation** | KiCad, schematic capture, PCB layout/fabrication, circuit simulation, soldering, DMM, oscilloscope, logic-analyzer debugging |
 | **Programming & systems** | C, C++, Python, Linux, Git, Docker, FastAPI, Ceph, Proxmox, networking, Ollama, llama.cpp |
-| **Digital design** | Combinational/sequential logic, FSMs, registers, datapaths, and Xilinx ISE simulation **(coursework in progress)** |
+| **Digital design** | Verilog RTL and FPGA validation (Spartan-6, Xilinx ISE, Icarus Verilog), SUMP acquisition/trigger logic, VHDL, FSMs, registers, datapaths |
 | **CAD & fabrication** | Parametric CAD, FDM/SLA 3D printing, CO₂/diode/fiber laser fabrication, CNC machining and CAM |
 
 **Current focus:** microelectronics and digital design coursework, STM32 firmware, sensor-rich embedded devices, and practical validation of edge-AI systems.
