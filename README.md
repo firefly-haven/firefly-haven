@@ -29,17 +29,26 @@ I build and debug systems where **electronics, embedded firmware, and software m
 [My firmware and documentation](https://github.com/firefly-haven/PSOC-Trigger1) · [Full team project: Infineon-X](https://github.com/Infineon-X/infineon-x) · [Radar case study](https://firefly-haven.github.io/projects/radar-gesture.html)
 
 ### [Lantern — Interactive Projection Appliance](https://github.com/firefly-haven/lantern)
-**Raspberry Pi 4 · MPU-6050 · Python/FastAPI · Svelte/TypeScript · Embedded Linux**
+**Raspberry Pi 4 · MPU-6050 · Python/FastAPI · OpenCV · Svelte/TypeScript · Embedded Linux**
 
 - Built a local-first projector application with a fullscreen display, browser-based control UI, WebSocket updates, and systemd-based startup/recovery.
 - Brought up the IMU over I²C and verified **live accelerometer/gyroscope telemetry** on the Raspberry Pi and projector hardware.
-- **Prototype in progress:** automatic motion-triggered blanking and calibrated desk/wall/ceiling pose switching are not yet validated on hardware.
+- **V0.2 camera vision:** Gray-code structured light, RANSAC plane fit snapped to gravity, and a homography warp for automatic keystone correction; ORB surface recognition gated by the IMU gravity vector; coarse-to-fine SG90 servo autofocus; and Levenberg–Marquardt self-calibration of the projector–camera rig from ordinary scans (16° → 0.3° wall-orientation error in simulation). Covered by 41 simulation tests.
+- **Prototype in progress:** the vision pipeline, motion-triggered blanking, and pose switching are not yet validated on hardware.
 
-### NVIDIA Jetson AGX Orin — Local AI & OCR
-**Jetson AGX Orin 32 GB · CUDA · Ollama · llama.cpp · Python · Linux**
+### STM32 CO₂ Timer/Clock with NTP Drift Correction — ENGR 478 team project
+**STM32L476 · Register-level C · ESP32-S3 · I²C · Timers · Low-power modes**
+
+- Countdown timer/clock with an SGP30 eCO₂ alarm, light-triggered sleep, and an ESP32-S3 co-processor that disciplines the clock against NTP.
+- As **integration lead**, I own the application state machine, ESP32-S3 firmware and STM32 TIM2 capture of its sync pulse, the I²C driver, the drift-correction model, and the enclosure.
+- Switched the system clock to MSI locked to the 32.768 kHz LSE and captured timebase test data. *In progress; due December 2026.*
+
+### Local AI Inference — Jetson AGX Orin & ODROID Cluster
+**Jetson AGX Orin 32 GB · ODROID XU4 (ARMv7) · CUDA · Ollama · llama.cpp · Python · Linux**
 
 - Built and tested a CUDA-enabled llama.cpp setup and benchmarked local inference, investigating **long-context performance, Flash Attention, KV-cache settings, and unified-memory limits**.
 - Connected local inference to an Obsidian OCR workflow with page-level transcription and visual quality checks.
+- Benchmarked distributed llama.cpp on a **four-node 32-bit ODROID XU4 cluster**: patched three pointer/size_t wire-format bugs that hung ggml-RPC on ARMv7, compared single-node, 4-way voting, and layer-split inference on GSM8K/ARC-Challenge, and traced cluster-wide hard resets to **12 W PoE splitters browning out** under full NEON load (stable at a 1.7 GHz cap).
 - *Systems/deployment project; standalone public write-up not yet available.*
 
 ### Hardware Prototyping & PCB Fabrication
@@ -73,6 +82,6 @@ Previously held customer-facing technical and team-leadership roles at **Best Bu
 | **Digital design** | Verilog RTL and FPGA validation (Spartan-6, Xilinx ISE, Icarus Verilog), SUMP acquisition/trigger logic, VHDL, FSMs, registers, datapaths |
 | **CAD & fabrication** | Parametric CAD, FDM/SLA 3D printing, CO₂/diode/fiber laser fabrication, CNC machining and CAM |
 
-**Current focus:** microelectronics and digital design coursework, STM32 firmware, sensor-rich embedded devices, and practical validation of edge-AI systems.
+**Current focus:** microelectronics and digital design coursework, STM32 firmware (ENGR 478 CO₂ clock), camera vision for Lantern, sensor-rich embedded devices, and practical validation of edge-AI systems.
 
 I'm particularly interested in internships where I can contribute to **board bring-up, firmware, test automation, and hardware/software integration**, while continuing to learn from experienced engineers.
