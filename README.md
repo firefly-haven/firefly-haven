@@ -2,9 +2,9 @@
 
 **Electrical Engineering Student @ San Francisco State University** · B.S. expected **2028** · San Francisco Bay Area
 
-I build and debug systems where **electronics, embedded firmware, and software meet**: sensor interfaces, PCB prototypes, edge-AI devices, and Linux-based hardware platforms. I enjoy taking projects from architecture and schematic design through bring-up, testing, and iteration.
+I build and debug systems where **electronics, embedded firmware, and software meet**: sensor interfaces, PCB prototypes, embedded ML and edge-AI devices, and Linux-based hardware platforms. I enjoy taking projects from architecture and schematic design through bring-up, testing, and iteration.
 
-**Seeking Summer 2027 internships** in embedded firmware, electrical/hardware engineering, hardware or silicon validation, robotics, and edge AI.
+**Seeking Summer 2027 internships** in embedded firmware, electrical/hardware engineering, hardware or silicon validation, robotics, and edge AI / embedded ML.
 
 [**Email**](mailto:jay.kochhar@gmail.com) · [**Portfolio**](https://firefly-haven.github.io/) · [**GitHub projects**](https://github.com/firefly-haven?tab=repositories)
 
@@ -20,7 +20,7 @@ I build and debug systems where **electronics, embedded firmware, and software m
 [Project repository & measured results](https://github.com/firefly-haven/mojo-v2-logic-analyzer) · [Portfolio case study](https://firefly-haven.github.io/projects/mojo-logic-analyzer.html)
 
 ### [60 GHz Radar Gesture Recognition — PSoC 6](https://github.com/firefly-haven/PSOC-Trigger1)
-**Embedded C · Infineon XENSIV BGT60TR13C · DEEPCRAFT · GPIO/UART**
+**Embedded C · Embedded ML · Infineon XENSIV BGT60TR13C · DEEPCRAFT · GPIO/UART**
 
 - Adapted Infineon's PSoC 6 radar/embedded-ML example into a gesture-input subsystem for a larger assistive facial-recognition project.
 - Collected and labeled radar samples, **trained and deployed a custom swipe gesture**, and tested inference on physical hardware.
@@ -77,11 +77,12 @@ Previously held customer-facing technical and team-leadership roles at **Best Bu
 | Area | Tools and experience |
 | --- | --- |
 | **Embedded hardware** | PSoC 6, STM32 (C/ARM assembly), ESP32/ESP8266, Raspberry Pi, Jetson AGX Orin; GPIO, UART, I²C, sensor and motor interfaces |
+| **Embedded ML & edge AI** | On-device gesture model training and deployment (Infineon DEEPCRAFT on PSoC 6), local LLM inference on Jetson AGX Orin and ARM clusters (llama.cpp, Ollama), OpenCV-based on-device vision |
 | **Electronics & validation** | KiCad, schematic capture, PCB layout/fabrication, circuit simulation, soldering, DMM, oscilloscope, logic-analyzer debugging |
 | **Programming & systems** | C, C++, Python, Linux, Git, Docker, FastAPI, Ceph, Proxmox, networking, Ollama, llama.cpp |
 | **Digital design** | Verilog RTL and FPGA validation (Spartan-6, Xilinx ISE, Icarus Verilog), SUMP acquisition/trigger logic, VHDL, FSMs, registers, datapaths |
 | **CAD & fabrication** | Parametric CAD, FDM/SLA 3D printing, CO₂/diode/fiber laser fabrication, CNC machining and CAM |
 
-**Current focus:** microelectronics and digital design coursework, STM32 firmware (ENGR 478 CO₂ clock), camera vision for Lantern, sensor-rich embedded devices, and practical validation of edge-AI systems.
+**Current focus:** embedded ML and edge AI on resource-constrained hardware, microelectronics and digital design coursework, STM32 firmware (ENGR 478 CO₂ clock), camera vision for Lantern, and sensor-rich embedded devices.
 
 I'm particularly interested in internships where I can contribute to **board bring-up, firmware, test automation, and hardware/software integration**, while continuing to learn from experienced engineers.
